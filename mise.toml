@@ -1,4 +1,4 @@
-# Keep node in sync with .nvmrc, which hosting reads.
+# Cloudflare Pages reads NODE_VERSION and PNPM_VERSION from its dashboard; keep them in sync.
 [tools]
 node = "26.11.1"
 pnpm = "12.9.1"
